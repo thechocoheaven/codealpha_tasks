@@ -1,89 +1,31 @@
-# CodeAlpha Cyber Security Internship Tasks
+# Phishing Awareness Training
 
-## Internship Domain
-Cyber Security
+## Description
+This project was developed as part of the CodeAlpha Cyber Security Internship.
 
-## Organization
-CodeAlpha
+The presentation aims to educate users about phishing attacks, social engineering tactics, fake websites, suspicious emails, and best practices to stay secure online.
 
-## Internship Duration
-3 Months Internship Program
+## Topics Covered
 
----
+- Introduction to Phishing
+- Types of Phishing Attacks
+- Common Signs of Phishing Emails
+- Fake Websites and URL Analysis
+- Social Engineering Techniques
+- Real-World Phishing Examples
+- Best Practices for Protection
+- Interactive Quiz and Answers
 
-# Projects Completed
+## Tools Used
 
-## Task 1: Basic Network Sniffer
+- Canva
+- PowerPoint
+- PDF Export
 
-### Description
-A Python-based network packet sniffer developed using Scapy to capture and analyze live network traffic.
+## Author
 
-The project demonstrates how packets flow through a network and extracts important packet information.
+Nandani Dodiya
 
-### Features
-
-- Captures live network packets
-- Displays source IP address
-- Displays destination IP address
-- Identifies network protocols (TCP/UDP)
-- Shows payload preview
-- Performs packet analysis
-
-### Technologies Used
-
-- Python
-- Scapy
-- Networking Concepts
-
-### How to Run
-
-Install dependencies:
-
-pip install -r requirements.txt
-
-
-Run the program:
-
-python sniffer.py
-
-
----
-
-# Task 2: Phishing Awareness Training
-
-### Description
-
-A cybersecurity awareness module explaining phishing attacks, social engineering techniques, fake websites, and prevention methods.
-
-### Topics Covered
-
-- What is phishing
-- Types of phishing attacks
-- Phishing email identification
-- Fake URL analysis
-- Social engineering techniques
-- Real-world phishing examples
-- Prevention practices
-- Interactive quiz
-
----
-
-# Skills Learned
-
-- Network packet analysis
-- Python scripting
-- Cybersecurity fundamentals
-- Threat awareness
-- Social engineering analysis
-- Security best practices
-
-
----
-
-# Internship
+## Internship
 
 CodeAlpha Cyber Security Internship
-
-Completed Projects:
-- Basic Network Sniffer
-- Phishing Awareness Training

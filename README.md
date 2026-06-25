@@ -1,89 +1,34 @@
-# CodeAlpha Cyber Security Internship Tasks
+# Basic Network Sniffer
 
-## Internship Domain
-Cyber Security
+## Description
+A Python-based network packet sniffer built using Scapy.
+The project captures live network packets and analyzes packet information such as IP addresses, protocols, and payload data.
 
-## Organization
-CodeAlpha
+## Features
+- Live packet capturing
+- Source IP detection
+- Destination IP detection
+- TCP/UDP protocol identification
+- Payload preview
 
-## Internship Duration
-3 Months Internship Program
-
----
-
-# Projects Completed
-
-## Task 1: Basic Network Sniffer
-
-### Description
-A Python-based network packet sniffer developed using Scapy to capture and analyze live network traffic.
-
-The project demonstrates how packets flow through a network and extracts important packet information.
-
-### Features
-
-- Captures live network packets
-- Displays source IP address
-- Displays destination IP address
-- Identifies network protocols (TCP/UDP)
-- Shows payload preview
-- Performs packet analysis
-
-### Technologies Used
-
+## Technologies Used
 - Python
 - Scapy
-- Networking Concepts
 
-### How to Run
+## Installation
+Install required library:
+pip install scapy
 
-Install dependencies:
-
-pip install -r requirements.txt
-
-
-Run the program:
-
+## Execution
+Run:
 python sniffer.py
 
+## Sample Output
+Source IP: 192.168.31.113
+Destination IP: 52.178.17.2
+Protocol: TCP
 
----
-
-# Task 2: Phishing Awareness Training
-
-### Description
-
-A cybersecurity awareness module explaining phishing attacks, social engineering techniques, fake websites, and prevention methods.
-
-### Topics Covered
-
-- What is phishing
-- Types of phishing attacks
-- Phishing email identification
-- Fake URL analysis
-- Social engineering techniques
-- Real-world phishing examples
-- Prevention practices
-- Interactive quiz
-
----
-
-# Skills Learned
-
-- Network packet analysis
-- Python scripting
-- Cybersecurity fundamentals
-- Threat awareness
-- Social engineering analysis
-- Security best practices
-
-
----
-
-# Internship
-
-CodeAlpha Cyber Security Internship
-
-Completed Projects:
-- Basic Network Sniffer
-- Phishing Awareness Training
+## Learning Outcome
+- Understanding packet structures
+- Network traffic monitoring
+- Basic protocol analysis
